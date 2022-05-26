@@ -16,8 +16,8 @@ The X-Wing software can perform four tasks:
 
 # Contents of the wiki:
 
-* [Install](https://github.com/qlu-lab/X-Wing/wiki/0.-Preparation-for-X%E2%80%90Wing) `X-Wing`
-* [Fit](https://github.com/qlu-lab/X-Wing/wiki/1.-Improve-Cross%E2%80%90Population-polygenic-prediction-using-X%E2%80%90Wing) `X-Wing` to improve genetic risk prediction in ancestrally diverse populations
+* [Install](https://github.com/qlu-lab/X-Wing/wiki/0.-Preparation-for-X%E2%80%90Wing) `X-Wing` and prepare the data required.
+* [Fit](https://github.com/qlu-lab/X-Wing/wiki/1.-Improve-Cross%E2%80%90Population-polygenic-prediction-using-X%E2%80%90Wing)  `X-Wing` to improve genetic risk prediction in ancestrally diverse populations.
 * [Example](https://github.com/qlu-lab/X-Wing/wiki/2.-Real-example-for-X%E2%80%90Wing) of fitting `X-Wing` using real data.
 
 
