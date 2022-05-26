@@ -2,7 +2,7 @@ Welcome to the `X-Wing` wiki!
 
 # Overview of X-Wing
 
-X-Wing (**Cross**-population **W**eight**ing**) is a cross-population polygenic prediction framework. It contains three methods:
+`X-Wing` (**Cross**-population **W**eight**ing**) is a cross-population polygenic prediction framework. It contains three methods:
 
 * `LOGODetect`(**LO**cal **G**enetic c**O**rrelation **DETECT**or) (Also see [here](https://github.com/ghm17/LOGODetect))
 * `PANTHER`(**P**olygenic prediction using Bayesian **AN**no**T**ation-dependent **H**ors**E**shoe **R**egression)
@@ -14,7 +14,13 @@ The X-Wing software can perform four tasks:
 3. Incorporate annotations into single and cross-population polygenic prediction using `PANTHER`.
 4. Estimate the linear combination weights for multiple PRS by GWAS summary statistics alone using `LEOPARD`.
 
-## Contents of the wiki:
+# Contents of the wiki:
+
+* Install X-Wing and prepare the data required for `X-Wing`
+* Fit `X-Wing` to improve genetic risk prediction in ancestrally diverse populations
+* Example of `X-Wing` workflow
+
+
 
 
 
