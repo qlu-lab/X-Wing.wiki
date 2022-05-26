@@ -14,6 +14,8 @@ The X-Wing software can perform four tasks:
 3. Incorporate annotations into single and cross-population polygenic prediction using `PANTHER`.
 4. Estimate the linear combination weights for multiple PRS by GWAS summary statistics alone using `LEOPARD`.
 
+## Contents of the wiki:
+
 
 
 
