@@ -8,7 +8,7 @@ Welcome to the `X-Wing` wiki!
 * `PANTHER`(**P**olygenic prediction using Bayesian **AN**no**T**ation-dependent **H**ors**E**shoe **R**egression)
 * `LEOPARD`(**L**in**E**ar c**O**mbination for **P**olygenic score using gw**A**s summa**R**y statistics **D**ata)
 
-The X-Wing software can perform four tasks:
+The `X-Wing` software can perform four tasks:
 1. **Improve genetic risk prediction in ancestrally diverse populations using `X-Wing`**.
 2. Identify small genome segments harboring cross-population local genetic correlation signals using `LOGODetect`.
 3. Incorporate annotations into single and cross-population polygenic prediction using `PANTHER`.
